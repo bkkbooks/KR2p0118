@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0118/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 散見簡牘合輯甘肅高台常封晉墓木牘徐小牛常孫阿之賈萬軍孟梁淑湖樹得顏阿孟浡湖湖賢湖董踈亡人白當護之致踈為信
+  hash: sha256:49c5be8d9ecdb792bda826f56bea91926c24f3ce76df1f9a509adb714b979caa
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0118_CHANT_001-1a.1-h}
+metadata:
+  title: 甘肅高台常封晉墓木牘
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0118.xml
+hash: sha256:4bb23a6155b007dcd00f83cbf4756e6dfb90013104c6fb055a8fb23939888426
