@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2p0118/v1
 canonical_location: https://kanripo.org/bkk/KR2p0118/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 甘肅高台常封晉墓木牘
   identifiers:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 散見簡牘合輯甘肅高台常封晉墓木牘
   type: section
   level: 1
-hash: sha256:2a192bfffda6223e4a8399b145db4f13efbadc6a48fbaf6a66e04bc59653674f
+hash: sha256:1e967ed1133d954afdc3401ee87df27773719c5fafc36d712605af8ed4889d97
